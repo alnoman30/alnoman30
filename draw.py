@@ -37,8 +37,8 @@ def tw(text, size, face='JB', weight=400):
     return sum(hmtx[cmap.get(ord(c), cmap[32])][0] for c in text) * size / upm
 
 # ---- hero ----
-NAME, SUB = 'Noman', 'Frontend developer from Bangladesh. I build fast, animated websites with clean code.'
-chips = [('frontend developer', 1), ('Tailwind CSS', 0), ('React + Laravel', 0), ('animation-first UI', 0)]
+NAME, SUB = 'Noman', 'Web developer from Bangladesh. I build fast, animated websites with clean code.'
+chips = [('web developer', 1), ('Tailwind CSS', 0), ('React + Laravel', 0), ('animation-first UI', 0)]
 x, cs = 208, []
 for i, (t, hot) in enumerate(chips):
     cw = tw(t, 14) + 30
@@ -50,7 +50,7 @@ nw = tw(NAME, HS, 'SY', 800)
 site = 'alnoman.vercel.app'
 sw = tw(site, 17, 'JB', 700) + 36
 MONO = f'''<rect x="48" y="60" width="128" height="128" rx="30" fill="{TILE}" stroke="{ACC}" stroke-width="3"/>
-<text x="112" y="134" class="s" font-size="40" font-weight="800" fill="{FG}" text-anchor="middle">AN</text>
+<text x="112" y="140" class="s" font-size="68" font-weight="800" fill="{FG}" text-anchor="middle">N</text>
 <rect x="84" y="158" width="56" height="7" rx="3.5" fill="{ACC}"/>'''
 w('hero', HEAD.format(w=1200, h=300, a=f"Hi, I'm Abdullah Al Noman. {SUB}",
   css='.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}') + DOTS + card(1200, 300) + f'''
@@ -73,10 +73,10 @@ for name, label, sub, hot in [('btn-site', 'Portfolio', 'alnoman.vercel.app', 1)
 </svg>''')
 
 # ---- terminal ----
-lines = [('$', 'whoami', 'p'), ('', 'noman  ·  frontend developer  ·  Bangladesh', 'b'),
+lines = [('$', 'whoami', 'p'), ('', 'noman  ·  web developer  ·  Bangladesh', 'b'),
          ('', 'I turn designs into fast, animated, responsive websites.', 'o'),
          ('$', 'cat now.txt', 'p'),
-         ('→', 'building MemoryVault AI: a Next.js + Supabase document vault with AI chat', 'n'),
+         ('→', 'building OpenLoop: an AI assistant for unfinished tasks, promises and payments', 'n'),
          ('→', 'redesigning my portfolio at alnoman.vercel.app', 'n'),
          ('→', 'going deeper on full stack: Laravel APIs with React front ends', 'n'),
          ('→', 'open to collaborating on web projects', 'n')]
@@ -92,7 +92,7 @@ for i, (p, t, k) in enumerate(lines):
     y += 34
 H = y + 52
 out.append(f'<g class="ty" style="animation-delay:{.4 + len(lines)*.35:.2f}s"><text x="64" y="{y + 12}" class="m" font-size="18" font-weight="700" fill="{ACC}">$</text><rect x="90" y="{y - 3}" width="11" height="20" fill="{ACC}" class="bl"/></g>')
-w('terminal', HEAD.format(w=1200, h=H + 20, a='whoami: Noman, frontend developer from Bangladesh. Now: building MemoryVault AI, redesigning my portfolio, going deeper on Laravel and React, open to collaborating.',
+w('terminal', HEAD.format(w=1200, h=H + 20, a='whoami: Noman, web developer from Bangladesh. Now: building OpenLoop, redesigning my portfolio, going deeper on Laravel and React, open to collaborating.',
   css='.ty{animation:ty .5s steps(18) both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}.bl{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}') + DOTS + card(1200, H + 20) + f'''
 <rect x="24" y="24" width="1152" height="{H - 28}" rx="14" fill="#121217" stroke="{LINE}"/>
 <circle cx="50" cy="52" r="6" fill="#ff6b6b"/><circle cx="70" cy="52" r="6" fill="#3a3a42"/><circle cx="90" cy="52" r="6" fill="{ACC}"/>

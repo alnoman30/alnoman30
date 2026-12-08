@@ -2,7 +2,7 @@
   <img src="assets/1.gif" alt="Banner" style="max-width: 100%; height: auto;" />
 </p>
 
-<a href="https://alnoman.vercel.app"><img src="img/hero.svg" width="100%" alt="Hi, I'm Abdullah Al Noman. Frontend developer from Bangladesh. I build fast, animated websites with clean code."></a>
+<a href="https://alnoman.vercel.app"><img src="img/hero.svg" width="100%" alt="Hi, I'm Abdullah Al Noman. Web developer from Bangladesh. I build fast, animated websites with clean code."></a>
 
 <p align="center">
   <a href="https://alnoman.vercel.app"><img src="img/btn-site.svg" height="40" alt="Portfolio: alnoman.vercel.app"></a>
