@@ -10,7 +10,7 @@
 </style>
 <defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1e1e25"/></pattern></defs><rect width="1200" height="316" rx="22" fill="#0e0e11"/><rect width="1200" height="316" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="315" rx="21.5" fill="none" stroke="#26262d"/>
 <text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-.5" fill="#f1f1ec">On GitHub</text>
-<text x="1152" y="70" class="m up" font-size="14" fill="#7f7f88" text-anchor="end">redrawn every night · 14 Dec 2026</text>
+<text x="1152" y="70" class="m up" font-size="14" fill="#7f7f88" text-anchor="end">redrawn every night · 15 Dec 2026</text>
 <g class="up" style="animation-delay:0.15s"><rect x="48" y="108" width="352" height="168" rx="16" fill="#48d8aa" stroke="#48d8aa"/>
 <text x="70" y="182" class="s" font-size="64" font-weight="800" letter-spacing="-2" fill="#08140f">631</text>
 <text x="70" y="220" class="m" font-size="14" fill="#17463a">contributions in</text><text x="70" y="242" class="m" font-size="14" fill="#17463a">the last year</text></g><g class="up" style="animation-delay:0.25s"><rect x="424" y="108" width="352" height="168" rx="16" fill="#15151a" stroke="#26262d"/>
